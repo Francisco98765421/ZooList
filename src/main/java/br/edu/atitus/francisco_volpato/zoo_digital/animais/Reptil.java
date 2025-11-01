@@ -25,7 +25,6 @@ public abstract class Reptil extends Animal {
         System.out.println(getNome() + " está trocando de pele.");
     }
 
-    public void emitirSom() {
-        System.out.println(getNome() + " está emitindo som característico do réptil.");
-    }
+    public abstract void emitirSom();
+
 }

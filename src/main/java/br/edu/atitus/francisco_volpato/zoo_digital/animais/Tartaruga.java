@@ -17,4 +17,8 @@ public class Tartaruga extends Reptil implements Nadador, Corredor {
     public void correr() {
         System.out.println(getNome() + " está andando lentamente!");
     }
+    @Override
+    public void emitirSom() {
+        System.out.println(getNome() + " está gemendo");
+    }
 }
