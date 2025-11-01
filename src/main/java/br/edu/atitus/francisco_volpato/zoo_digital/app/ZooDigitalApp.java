@@ -163,9 +163,6 @@ public class ZooDigitalApp {
         }
     }
 
-    // =====================================
-    // 3 - Listar corredores
-    // =====================================
     private void listarCorredores() {
         System.out.println("\n=== Animais Corredores ===");
         for (Animal a : animais) {
